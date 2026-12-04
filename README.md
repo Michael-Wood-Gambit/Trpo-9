@@ -10,4 +10,4 @@
 ## Авторы
 
 * **Michael-Wood-Gambit* - *Initial work* - ([https://github.com/Michael-Wood-Gambit])
-* **nikmalah* - *Initial work* - ([https://github.com/nikmalah])
+* **NikMalah2008* - *Initial work* - ([https://github.com/NikMalah2008])
